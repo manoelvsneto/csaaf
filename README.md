@@ -6,13 +6,14 @@
 
 **Author:** Manoel Valerio da Silveira Neto
 
-**Affiliation:** Pontifical Catholic University of Parana (PUCPR), Graduate Program in Informatics
+**Affiliation:** Pontifical Catholic University of Paraná (PUCPR), Graduate Program in Informatics
 
 **Year:** 2026
 
 **Companion artifacts:** SMoSA (subway map) and CSAAS (software system)
+Citation: Silveira Neto, M. V., Malucelli, A. and Reinehr, S. (2026). A Subway Map of Software Architecture: A Multivocal Review and Visual Framework. In Proceedings of the 28th International Conference on Enterprise Information Systems - Volume 2: ICEIS; ISBN 978-989-758-834-1; ISSN 2184-4992, SciTePress, pages 1431-1442. DOI: 10.5220/0014672700004018.
 
-**License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+**License:** Creative Commons Attribution-ShareAlike 4.0 International - CC BY‑ND 4.0
 
 ## Abstract
 
