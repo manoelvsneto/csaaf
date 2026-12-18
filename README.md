@@ -1,20 +1,5 @@
 # Continuous Software Architecture Assessment Framework (CSAAF)
 
-> Reference specification, operational catalogue, and evidence guide.
-
-**Artifact:** CSAAF
-
-**Author:** Manoel Valerio da Silveira Neto
-
-**Affiliation:** Pontifical Catholic University of Paraná (PUCPR), Graduate Program in Informatics
-
-**Year:** 2026
-
-**Companion artifacts:** SMoSA (subway map) and CSAAS (software system)
-Citation: Silveira Neto, M. V., Malucelli, A. and Reinehr, S. (2026). A Subway Map of Software Architecture: A Multivocal Review and Visual Framework. In Proceedings of the 28th International Conference on Enterprise Information Systems - Volume 2: ICEIS; ISBN 978-989-758-834-1; ISSN 2184-4992, SciTePress, pages 1431-1442. DOI: 10.5220/0014672700004018.
-
-**License:** Creative Commons Attribution-ShareAlike 4.0 International - CC BY‑ND 4.0
-
 ## Abstract
 
 The Continuous Software Architecture Assessment Framework (CSAAF) is a context-sensitive, evidence-based framework for repeated evaluation of the architectural state of software solutions. It organizes architectural knowledge through the ten lines and 82 stations of the Subway Map of Software Architecture (SMoSA), evaluates applicable stations with an ordinal 0--5 rubric, preserves justifications and observable evidence, supports weighted contextual profiles, and provides a controlled procedure for identifying signals that may require investigation as Architectural Technical Debt (ATD).
@@ -502,17 +487,6 @@ Do not publish identifiable organizations, participants, confidential evidence, 
 }
 ```
 
-## Suggested Zenodo metadata
-
-- **Title:** Continuous Software Architecture Assessment Framework (CSAAF): Reference Specification and 82-Station Outcome/Evidence Catalogue
-- **Author:** Manoel Valerio da Silveira Neto
-- **Description:** English reference specification of CSAAF, including scope, applicability, ordinal rubric, weighted aggregation, evidence, ATD operationalization, assessment process, contextual profile, empirical evaluation status, and the complete SMoSA-derived catalogue.
-- **Keywords:** software architecture; architecture assessment; continuous assessment; evidence-based assessment; architectural technical debt; SMoSA; CSAAF; CSAAS
-- **License:** CC BY-SA 4.0
-- **Language:** English
-- **Resource type:** Documentation / research framework
-- **Version:** 2026
-
 ## Limitations
 
 - Content validity and practical clarity depend on continued expert review.
@@ -523,4 +497,3 @@ Do not publish identifiable organizations, participants, confidential evidence, 
 - Inter-rater agreement was not estimated in the reported research.
 - No causal evidence demonstrates ATD reduction or longitudinal effectiveness.
 - CSAAS export, automated metric collection, and automatic fitness-function execution were not implemented in the studied scope.
-
